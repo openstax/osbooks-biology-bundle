@@ -63,7 +63,7 @@
 <entry>5.4 A Explain deviations from Mendel’s model of the inheritance of traits.</entry>
 </row>
 <row>
-    <row>
+
 <entry namest="col1"><emphasis>Essential Knowledge</emphasis></entry>
 <entry>5.4.A.1 Patterns of inheritance of many traits do not follow the ratios predicted by Mendel’s laws and can be identified by quantitative analysis, when the observed phenotypic ratios statistically differ from the predicted ratios.</entry>
 </row>
@@ -71,6 +71,7 @@
 <entry namest="col1"><emphasis>Essential Knowledge</emphasis></entry>
 <entry>5.4.A.3 Pleiotrophy is a phenomenon in which the expression of a single gene results in multiple traits or effects; these traits therefore do not segregate independently.</entry>
 </row>
+<row>
 <entry namest="col1"><emphasis>Essential Knowledge</emphasis></entry>
 <entry>5.4.A.4 Some traits result from non-nuclear inheritance.<newline/>
 i. Chloroplast and mitochondria are randomly assorted to gametes and daughter cells; thus, traits determined by chloroplast and mitochondrial DNA do not follow simple Mendelian rules.<newline/>
@@ -116,7 +117,7 @@ v. percentages and percent changes</entry>
             <title>Alleles Can Be Dominant or Recessive</title>
             <para id="fs-id1432196">Mendel’s <term id="term-00001">law of dominance</term> states that in a heterozygote, one trait will conceal the presence of another trait for the same characteristic. Rather than both alleles contributing to a phenotype, the dominant allele will be expressed exclusively. The recessive allele will remain “latent” but will be transmitted to offspring by the same manner in which the dominant allele is transmitted. The recessive trait will only be expressed by offspring that have two copies of this allele (<link target-id="fig-ch12_03_01"/>), and these offspring will breed true when self-crossed.</para>
             <para id="fs-id1790967">Since Mendel’s experiments with pea plants, other researchers have found that the law of dominance does not always hold true. Instead, several different patterns of inheritance have been found to exist.</para>
-            <figure id="fig-ch12_03_01" class="unnumbered"><label/><media id="fs-id1769852" alt="Photo shows an albino alligator in the Swamp at the California Academy of Sciences.">
+            <figure id="fig-ch12_03_01"><label/><media id="fs-id1769852" alt="Photo shows an albino alligator in the Swamp at the California Academy of Sciences.">
                 <image mime-type="image/jpg" src="../../media/Figure_12_03_01.jpg" width="250"/>
             </media>
                 <caption>The alligator in the photo expresses albinism, a recessive trait.</caption></figure></section>
