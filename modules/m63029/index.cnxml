@@ -254,7 +254,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
 <title>Science Practice Challenge Questions</title>
 <exercise id="fs-id1166173099724">
 <problem id="fs-id1166162677883">
-<para id="fs-id1166168473593">The following problem extends the Hardy-Weinberg model of population dynamics that was covered in Chapter 19. It applies mathematics that would be appropriate after a second course in Algebra. While the concept applied in this problem are within the scope of the Exam the mathematical representations are not and the item is provided to allow students who are able another look at the concepts.</para>
+<para id="fs-id1166168473593">The following problem extends the Hardy-Weinberg model of population dynamics that was covered in Chapter 19. It applies mathematics that would be appropriate after a second course in Algebra. While the concepts applied in this problem are within the scope of the Exam the mathematical representations are not and the item is provided to allow students who are able another look at the concepts.</para>
 <para id="fs-id1166171773540">The Hardy-Weinberg model of population dynamics is an algebraic representation of the relationships among genotype frequencies, F, and the probability of the dominant allele A, p, and the recessive allele a, q. The Hardy-Weinberg model of population dynamics is based on several assumptions. One of these assumptions is random mating. If all genes in a population are equally able to reproduce, this means that all genes are equally fit and equally fertile.  Consequently, the population never evolves.</para>
 <para id="fs-id1166173456528">Populations do evolve and the Hardy-Weinberg model can be modified slightly to allow evolution to occur. Suppose that there is an initial population at generation zero and the probability of the dominant allele at that time is p<sub>0</sub>. Later, at population k the probability is different. But if the frequencies of the three different combinations of alleles is known then the probabilities p<sub>k</sub> and q<sub>k</sub> can be calculated at generation k</para>
 <para id="fs-id1166167243174">(1) <m:math display="block">
@@ -287,7 +287,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
    <m:mo stretchy="false">(</m:mo><m:mi>A</m:mi><m:mi>a</m:mi><m:mo stretchy="false">)</m:mo>
   </m:mrow>
  
-</m:math></para><para id="fs-id1166171952611">And since p and q are probabilities for a case where only two alleles exist, p+q=1. Then also (p+q)<sup>2</sup>=1, leading the Hardy-Weinberg equation</para>
+</m:math></para><para id="fs-id1166171952611">And since p and q are probabilities for a case where only two alleles exist, p+q=1. Then also (p+q)<sup>2</sup>=1, leading to the Hardy-Weinberg equation</para>
 <equation id="fs-id1166168436358"><m:math display="block">
  
   <m:mrow>
@@ -473,7 +473,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
 </tgroup>
 </table>
 <para id="fs-id1166162771327">D. <emphasis>Pose two scientific questions</emphasis> concerning the behavioral response indicated by the data that can be tested experimentally.</para>
-<para id="fs-id1166168541189">E. Is there a question you can add here to wrap up this set with this LO from the list? In this case light is the single environmental factor, and they two phenotypes are ebony and wild type that result from different genotypes within the population of flies.</para>
+<para id="fs-id1166168541189">E. Is there a question you can add here to wrap up this set with this LO from the list? In this case light is the single environmental factor, and the two phenotypes are ebony and wild type that result from different genotypes within the population of flies.</para>
 </problem>
 </exercise>
 </section>

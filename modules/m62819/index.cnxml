@@ -459,7 +459,7 @@ v. percentages and percent changes</entry>
 <para id="fs-id1164966602929">C. The probability method is an easy way to calculate the likelihood of each particular phenotype, but it doesnt simultaneously display the probability of all possible phenotypes.  The forked line representation described in the text allows the entire phenotypic distribution to be displayed.  Using the forked line method, calculate the probabilities in a cross between <emphasis effect="italics">AABBCc</emphasis> and <emphasis effect="italics">Aabbcc</emphasis> parents:</para>
 <list id="fs-id1164968662572">
 <item>all traits are recessive: aabbcc </item>
-<item>traits are dominant at each loci, A?B?C? </item>
+<item>traits are dominant at each locus, A?B?C? </item>
 <item>traits are dominant at two genes and recessive at the third</item>
 <item>traits are dominant at one gene and recessive at the other two</item>
 </list>
