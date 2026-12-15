@@ -365,6 +365,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
     <m:mi>F</m:mi>
     <m:mi>k</m:mi>
    </m:msub>
+<m:mo stretchy="false">(</m:mo><m:mi>a</m:mi><m:mi>a</m:mi><m:mo stretchy="false">)</m:mo>
    <m:mi> </m:mi><m:mo>=</m:mo>
 </m:mrow></m:math><newline/><m:math display="block"><m:mrow>
 <m:mi> </m:mi><m:msup>
@@ -397,7 +398,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
      <m:mi>A</m:mi><m:mi>a</m:mi>
     </m:mrow>
    </m:msub>
-   <m:mo>/</m:mo><m:msup>
+   <m:mo>+</m:mo><m:msup>
     <m:mi>q</m:mi>
     <m:mn>2</m:mn>
    </m:msup>
@@ -473,7 +474,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
 </tgroup>
 </table>
 <para id="fs-id1166162771327">D. <emphasis>Pose two scientific questions</emphasis> concerning the behavioral response indicated by the data that can be tested experimentally.</para>
-<para id="fs-id1166168541189">E. Is there a question you can add here to wrap up this set with this LO from the list? In this case light is the single environmental factor, and the two phenotypes are ebony and wild type that result from different genotypes within the population of flies.</para>
+<para id="fs-id1166168541189">E. In this investigation, light is the single environmental factor, and ebony and wild type are the two phenotypes that result from different genotypes within the population of flies. <emphasis>Predict</emphasis> how the frequency of the ebony phenotype will change over many generations in a population kept in the light and in a population kept in the dark, and <emphasis>justify</emphasis> your predictions with the data.</para>
 </problem>
 </exercise>
 </section>

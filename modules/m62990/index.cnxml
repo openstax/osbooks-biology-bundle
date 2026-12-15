@@ -331,10 +331,6 @@
       <m:mi>p</m:mi>
       <m:mi>A</m:mi>
      </m:msub>
-     <m:mo>+</m:mo><m:mn>2</m:mn><m:msub>
-      <m:mi>p</m:mi>
-      <m:mi>A</m:mi>
-     </m:msub>
      <m:msub>
       <m:mi>p</m:mi>
       <m:mi>O</m:mi>
@@ -353,10 +349,6 @@
       <m:mi>p</m:mi>
       <m:mi>B</m:mi>
      </m:msub>
-     <m:mo>+</m:mo><m:mn>2</m:mn><m:msub>
-      <m:mi>p</m:mi>
-      <m:mi>B</m:mi>
-     </m:msub>
      <m:msub>
       <m:mi>p</m:mi>
       <m:mi>O</m:mi>
@@ -368,7 +360,7 @@
     <m:mtd>
      <m:mi>E</m:mi><m:mo stretchy="false">(</m:mo><m:mi>A</m:mi><m:mo>/</m:mo><m:mi>B</m:mi><m:mo stretchy="false">)</m:mo><m:mo>=</m:mo><m:mn>2</m:mn><m:mo>·</m:mo><m:msub>
       <m:mi>p</m:mi>
-      <m:mi>a</m:mi>
+      <m:mi>A</m:mi>
      </m:msub>
      <m:mo>·</m:mo><m:msub>
       <m:mi>p</m:mi>
