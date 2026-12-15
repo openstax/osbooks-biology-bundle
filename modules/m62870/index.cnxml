@@ -370,18 +370,18 @@ v. Migration can result in gene flow (the addition or removal of alleles from a 
 </section>
 <section id="fs-id1167063520871" class="ost-chapter-review ost-reading-discard ap-test-prep"><title>Test Prep for AP<sup>®</sup> Courses</title><exercise id="fs-id1167063649779" class="os-exercise">
 <problem id="fs-id1167063661882">
-<para id="fs-id1167063661884">The graph below shows the change in gene frequency of the two alleles of a gene: A and a. The population being
+<para id="fs-id1167063661884">The graph below shows the change in gene frequency of the two alleles of a gene: A and B. The population being
 studied has no emigration or immigration. Which type of evolution is likely occurring here and is the allele selected for,
 neutral, or selected against by natural selection?
 <newline/>
-<media id="eip-idm377480224" alt="Graphs show insect mouthpart length distribution. Year 1 displays a bimodal pattern, indicating two distinct length preferences. By Year 10, the distribution becomes unimodal, suggesting selection favored an intermediate length.">
-<image mime-type="image/jpeg" src="../../media/CNX_AP_Bio_19_01_InsectGr2.jpg" height="300"/>
+<media id="eip-idm377480224" alt="A line graph of allele frequency, from 0.0 to 1.0, over time for two alleles. The frequency of allele A fluctuates up and down in a random manner between about 0.25 and 0.8. The frequency of allele B also fluctuates randomly, between about 0.25 and 0.7, and does not follow the same pattern as allele A. On average, the frequency of each allele is about 0.5.">
+<image mime-type="image/jpeg" src="../../media/CNX_AP_Bio_19_02_AlleleGr1.jpg" height="275"/>
 </media>
 </para><para id="eip-idm475807072">
 <list id="eip-idm595658112" list-type="enumerated" number-style="lower-alpha"><item>non-random mating; both alleles are favored</item>
 <item>gene flow; allele A is favored</item>
 <item>genetic drift; both alleles are neutral</item>
-<item>natural selection; allele a is not favored</item>
+<item>natural selection; allele B is not favored</item>
 </list></para>
 </problem>
 </exercise>
@@ -389,13 +389,10 @@ neutral, or selected against by natural selection?
 <problem id="fs-id1167063656239">
 <para id="fs-id1167063656242">The graph below shows the change in gene frequency of the two alleles: A and B. These alleles are located on separate genes that do not influence each other in any way. The population being studied has no emigration or immigration. Which type of evolution is likely occurring here, if at all? Explain how you know.
 <newline/>
-<media id="eip-idm476138160" alt="Allele frequencies for three populations (1, 2, 3) and a prevailing wind direction. Allele C is present only in Population 1 (0.70), and absent (0.00) in Populations 2 and 3.">
-<image mime-type="image/jpeg" src="../../media/CNX_AP_Bio_19_02_PlantPop.jpg" height="400"/>
+<media id="eip-idm476138160" alt="A line graph of allele frequency, from 0.0 to 1.0, over time for two alleles. The frequency of allele A stays constant at about 0.6. The frequency of allele B fluctuates up and down in a random manner between about 0.3 and 0.8, with an average slightly above 0.5.">
+<image mime-type="image/jpeg" src="../../media/CNX_AP_Bio_19_02_AlleleGr2.jpg" height="262"/>
 </media>
-</para><para id="eip-idm401137328">
-<list id="eip-idm196239888" list-type="enumerated" number-style="lower-alpha"><item>no multiple choice available</item>
-<item>no multiple choice available</item>
-</list></para>
+</para>
 </problem>
 </exercise>
 <exercise id="fs-id1167067020801" class="os-exercise">
