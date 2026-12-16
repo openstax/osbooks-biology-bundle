@@ -114,17 +114,10 @@ iii. The excision of introns, along with the splicing and retention of exons, ge
 
 <section id="fs-id1951192" class="ost-tag-lo-apbio-ch15-s03-lo01 ost-tag-lo-apbio-ch15-s03-aplo-3-1">
 <title>Structure of an RNA Polymerase II Promoter</title>
-<para id="fs-id2196807">Eukaryotic promoters are much larger and more complex than prokaryotic promoters, but both have a TATA box. For example, in the mouse thymidine kinase gene, the TATA box is located at approximately -30 relative to the initiation (+1) site (<link target-id="fig-ch15_03_01"/>). For this gene, the exact TATA box sequence is TATAAAA, as read in the 5' to 3' direction on the nontemplate strand. This sequence is not identical to the <emphasis effect="italics">E. coli</emphasis> TATA box, but it conserves the A–T rich element. The thermostability of A–T bonds is low and this helps the DNA template to locally unwind in preparation for transcription.</para>
-<figure id="fig-ch15_03_01" class="ost-tag-lo-apbio-ch15-s03-lo01 ost-tag-lo-apbio-ch15-s03-aplo-3-1"><media id="fs-id2574107" alt="Illustration shows a series of transcription factors binding to the promoter, which is upstream of the gene. After all of the transcription factors are bound, RNA polymerase binds as well.">
-<image mime-type="image/jpg" src="../../media/Figure_15_03_01-cf10.jpg" width="280"/>
-</media>
-<caption>A generalized promoter of a gene transcribed by RNA polymerase II is shown. Transcription factors recognize the promoter. RNA polymerase II then binds and forms the transcription initiation complex.</caption></figure>
+<para id="fs-id2196807">Eukaryotic promoters are much larger and more complex than prokaryotic promoters, but both have a TATA box. For example, in the mouse thymidine kinase gene, the TATA box is located at approximately -30 relative to the initiation (+1) site. For this gene, the exact TATA box sequence is TATAAAA, as read in the 5' to 3' direction on the nontemplate strand. This sequence is not identical to the <emphasis effect="italics">E. coli</emphasis> TATA box, but it conserves the A–T rich element. The thermostability of A–T bonds is low and this helps the DNA template to locally unwind in preparation for transcription.</para>
+
 <note id="fs-id1461234" class="visual-connection ost-assessed-feature"><label>Visual Connection</label>
-<para id="fs-idm74169728">
-<figure id="fig-ch15_03_02" class="ost-tag-lo-apbio-ch15-s03-lo01 ost-tag-lo-apbio-ch15-s03-aplo-3-1"><media id="fs-id2278509" alt="An illustration shows that before RNA processing, there is a primary RNA transcript including five boxes labeled, left to right, as exon 1, intron, exon 2, intron, and exon 3. After RNA processing, there is a spliced RNA with these parts, left to right: a 5' cap, a 5' untranslated region, exon 1, exon 2, exon 3, a 3' untranslated region, and a poly-a tail.">
-<image mime-type="image/jpg" src="../../media/Figure_15_03_02-cb78.png" width="320"/>
-</media>
-<caption>Eukaryotic mRNA contains introns that must be spliced out. A 5' cap and 3' poly-A tail are also added.</caption></figure></para>
+
 <!-- <link window="new"  target-id="fig-ch15_03_02"/>No. Prokaryotes use different promoters than eukaryotes. -->
 <exercise id="fs-id1167065851052" class="os-exercise unnumbered"><label/>
 <problem id="fs-id1167065061989">
