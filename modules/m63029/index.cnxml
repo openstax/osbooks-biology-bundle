@@ -322,10 +322,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
 </equation>
 <para id="fs-id1166173164668">The gene distribution never changes and p<sub>k</sub>=p<sub>k-1</sub>.</para>
 <para id="fs-id1166173359228">The equations of the Hardy-Weinberg model were modified (Haldane, 1924) to create a model in which evolution occurs:</para>
-<para id="fs-id1166168067875">(2) <m:math display="block">
- 
-  <m:mrow>
-   <m:msub>
+<para id="fs-id1166168067875">(2) <m:math display="block"><m:mrow><m:msub>
     <m:mi>F</m:mi>
     <m:mi>k</m:mi>
    </m:msub>
@@ -343,7 +340,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
      <m:mi>A</m:mi><m:mi>A</m:mi>
     </m:mrow>
    </m:msub>
-   <m:mo>/</m:mo><m:mi>W</m:mi><m:mi> </m:mi><m:mspace width="0.25em"/><m:msub>
+   <m:mo>/</m:mo><m:mi>W</m:mi></m:mrow></m:math><newline/><m:math display="block"><m:mrow><m:msub>
     <m:mi>F</m:mi>
     <m:mi>k</m:mi>
    </m:msub>
@@ -361,14 +358,12 @@ Research into how animals allocate their energy resources for growth, maintenanc
      <m:mi>A</m:mi><m:mi>a</m:mi>
     </m:mrow>
    </m:msub>
-   <m:mo>/</m:mo><m:mi>W</m:mi><m:mi> </m:mi><m:mspace width="0.25em"/><m:msub>
+   <m:mo>/</m:mo><m:mi>W</m:mi></m:mrow></m:math><newline/><m:math display="block"><m:mrow><m:msub>
     <m:mi>F</m:mi>
     <m:mi>k</m:mi>
    </m:msub>
 <m:mo stretchy="false">(</m:mo><m:mi>a</m:mi><m:mi>a</m:mi><m:mo stretchy="false">)</m:mo>
-   <m:mi> </m:mi><m:mo>=</m:mo>
-</m:mrow></m:math><newline/><m:math display="block"><m:mrow>
-<m:mi> </m:mi><m:msup>
+   <m:mi> </m:mi><m:mo>=</m:mo><m:mi> </m:mi><m:msup>
     <m:mi>q</m:mi>
     <m:mn>2</m:mn>
    </m:msup>
@@ -382,7 +377,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
      <m:mi>a</m:mi><m:mi>a</m:mi>
     </m:mrow>
    </m:msub>
-   <m:mo>/</m:mo><m:mi>W</m:mi><m:mi> </m:mi><m:mspace width="0.25em"/><m:mi>W</m:mi><m:mi> </m:mi><m:mo>=</m:mo><m:mi> </m:mi><m:msup>
+   <m:mo>/</m:mo><m:mi>W</m:mi></m:mrow></m:math><newline/><m:math display="block"><m:mrow><m:mi>W</m:mi><m:mi> </m:mi><m:mo>=</m:mo><m:mi> </m:mi><m:msup>
     <m:mi>p</m:mi>
     <m:mn>2</m:mn>
    </m:msup>
@@ -407,10 +402,7 @@ Research into how animals allocate their energy resources for growth, maintenanc
     <m:mrow>
      <m:mi>a</m:mi><m:mi>a</m:mi>
     </m:mrow>
-   </m:msub>
-  </m:mrow>
- 
-</m:math></para><para id="fs-id1166171764543">Haldane divides by the factor W=F<sub>k</sub>(AA)+F<sub>k</sub>(Aa)+F<sub>k</sub>(aa) so that the probabilities that are still calculated with equation (1) to continue to satisfy the condition for p and q to represent probabilities: (p+q)<sup>2</sup>=1.</para>
+   </m:msub></m:mrow></m:math></para><para id="fs-id1166171764543">Haldane divides by the factor W=F<sub>k</sub>(AA)+F<sub>k</sub>(Aa)+F<sub>k</sub>(aa) so that the probabilities that are still calculated with equation (1) to continue to satisfy the condition for p and q to represent probabilities: (p+q)<sup>2</sup>=1.</para>
 <para id="fs-id1166168383748">A. <emphasis>Justify</emphasis> Haldanes model in terms of what the factors w<sub>AA</sub>, w<sub>Aa</sub>, and w<sub>aa</sub> mean.</para>
 <para id="fs-id1166171540879">B. Suppose that w<sub>AA</sub> = w<sub>Aa</sub> = 1, but that w<sub>aa</sub> = 0.8. <emphasis>Predict</emphasis> what will happen to the population over time.</para>
 <para id="fs-id1166168560756">Fitness is determined by the environment.  Moree (<emphasis effect="italics">The American Naturalist</emphasis>, 86, 1952) measured the relative fitness in <emphasis effect="italics">Drosophila melanogaster</emphasis> of a recessive allele that imparts black eye color as population density increases.  A varying number of flies with an equal number of males and females were placed in a pint jar and progeny counted.  In each experiment the population was initially heterozygous.</para>
