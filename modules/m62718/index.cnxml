@@ -235,11 +235,13 @@ The diversity of life on Earth is a result of mutations, or random changes in he
 
 <note id="fs-id1167066775168" class="ap-everyday ost-assessed-feature ost-tag-lo-apbio-ch01-s02-aplo-1-18 ost-tag-lo-apbio-ch01-s02-lo03">
 <label>Everyday Connection for AP<sup>®</sup> Courses</label>
-<para id="fs-id1167066791379">Phylogenetic trees can represent traits that are derived or lost due to evolution. One example is the absence of legs in some sea mammals. For example, Cetaceans are marine mammals that include toothed whales, such as dolphins and killer whales, and baleen whales, such as humpback whales. Cetaceans are descended from even-toed ungulates and share a common ancestry with the hippopotamus, cow, sheep, camel, and pig.</para><figure id="fs-id1167066805885">
+<para id="fs-id1167066791379">Phylogenetic trees can represent traits that are derived or lost due to evolution. One example is the absence of legs in some sea mammals. For example, Cetaceans are marine mammals that include toothed whales, such as dolphins and killer whales, and baleen whales, such as humpback whales. Cetaceans are descended from even-toed ungulates and share a common ancestry with the hippopotamus, cow, sheep, camel, and pig.</para>
+<!-- duplicate image in exercise
+<figure id="fs-id1167066805885">
 <media id="fs-id1167067082957" alt="A phylogenetic tree for mammals is illustrated. Most of the descendants of the common ancestor have legs except for the whale who shares a common ancestor with the camel, pig, deer, sheep and hippo; and manatee and dugong who share a common ancestor with the elephant.">
 <image mime-type="image/png" src="../../media/CNX_AP_Bio_Figure_01_03_02.jpg"/>
 </media>
-</figure>
+</figure>-->
 <exercise id="fs-id1167063630614" class="os-exercise unnumbered"><label/>
 <problem id="fs-id1167067055838">
 <para id="fs-id1167063790579"><link class="os-embed" url="#ost/api/ex/apbio-ch01-ex028"/></para>
